@@ -1,43 +1,64 @@
-# Hi, I'm Hina Tabassum 👋
+Hi 👋, I'm Hina Tabassum
 
-## Data Analyst | SQL | Power BI | Tableau | Excel
+Data Analyst | Business Analyst | Customer Experience Analyst
 
-I am a Data Analyst with 5+ years of professional experience in Customer Experience Analytics, Quality Analysis, Voice of Customer (VOC) Analysis, and Business Reporting.
+Data-driven professional with 6+ years of experience in Customer Experience Operations, Voice of Customer (VOC) Analysis, Quality Assurance, and Escalation Management, complemented by Data Analytics training and internship experience.
 
-Currently, I am building expertise in Data Analytics through hands-on projects in Healthcare Analytics and Adventure Works Business Analytics using SQL, Excel, Power BI, and Tableau.
+👩‍💻 About Me
 
-### Skills
+- 📊 Data Analyst Intern at AI Variant
+- 📈 Passionate about Business Intelligence, Data Visualization, and Analytics
+- 📍 Based in Bengaluru, Karnataka, India
+- 🌱 Currently enhancing my skills in SQL, Power BI, Tableau, and Python
+- 🎯 Interested in Data Analyst, Business Analyst, MIS Analyst, and Reporting Analyst roles
 
-* SQL
-* Microsoft Excel
-* Power BI
-* Tableau
-* Data Analysis
-* Data Visualization
-* KPI Reporting
-* Dashboard Development
-* Customer Experience Analytics
-* VOC Analysis
+🛠️ Technical Skills
 
-### Projects
+- SQL
+- Microsoft Excel
+- Power BI
+- Tableau
+- Power Query
+- Python (Basics)
+- R (Basics)
 
-* Healthcare Analytics Project
-* Adventure Works Analytics Project
-* Excel Dashboard Projects
-* Power BI Dashboard Projects
-* Tableau Dashboard Projects
+📊 Core Skills
 
-### Certifications
+- Data Analysis
+- Data Cleaning & Transformation
+- Dashboard Development
+- KPI Reporting
+- MIS Reporting
+- Business Analysis
+- Data Visualization
+- Root Cause Analysis
+- Voice of Customer (VOC) Analysis
+- Customer Analytics
+- Process Improvement
 
-* Data Analytics Certification – ExcelR
-* Data Analyst Internship – AI Variant
-* NASSCOM Data Analytics Certification (Planned)
+📂 Featured Projects
 
-### Connect With Me
+🏥 Healthcare Analytics Dashboard
 
-LinkedIn: https://www.linkedin.com/in/hina-tabassum-data-analyst
+- Built interactive Power BI dashboards using healthcare datasets.
+- Performed SQL queries, data validation, KPI reporting, and business insights.
+
+📈 Adventure Works Business Analytics
+
+- Analyzed sales, customer, and product data.
+- Developed KPI dashboards using SQL, Excel, Power BI, and Tableau.
+
+📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/hina-tabassum-data-analyst
+
+- Email: tabassumhina013@gmail.com
 
 ### Goal
 
 Transforming data into actionable insights to support business growth and informed decision-making.
+
+⭐ Thank you for visiting my GitHub profile!
+
+
 
